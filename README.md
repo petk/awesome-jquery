@@ -147,6 +147,7 @@ A curated list of awesome [jQuery](http://jquery.com/) plugins, resources and ot
 * [jQuery Notebook](https://github.com/raphaelcruzeiro/jquery-notebook) - A modern, simple and elegant WYSIWYG rich text editor.
 * [jQuery TE](http://jqueryte.com/) - Lightweight HTML editor.
 * [TinyMCE](https://www.tiny.cloud/) - Popular WYSIWYG editor with jQuery build and a jQuery integration plugin.
+* [Trumbowyg Plandalf](https://github.com/plandalf/trumbowyg-plandalf) - Trumbowyg plugin that adds buy buttons, embedded checkouts and countdown timers to the editor.
 
 [Back to top](#awesome-jquery)
 
