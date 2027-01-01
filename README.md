@@ -157,6 +157,7 @@ A curated list of awesome [jQuery](http://jquery.com/) plugins, resources and ot
 
 * [Bootstrap Multiselect](https://github.com/davidstutz/bootstrap-multiselect) - Multiselect for Bootstrap.
 * [File Upload](https://github.com/blueimp/jQuery-File-Upload) - File Upload widget with multiple file selection, drag&drop support, progress bar, validation and preview images, audio and video.
+* [FormSaver](https://github.com/utilmind/form-saver/tree/master/jquery) - Automatically save and restore HTML forms using localStorage, sessionStorage or the URL hash.
 * [Ideal Forms](https://github.com/elclanrs/jq-idealforms) - Framework for building and validating responsive HTML5 forms.
 * [jQuery Form Plugin](https://github.com/jquery-form/form) - Easy and unobtrusive HTML forms upgrade to use AJAX.
 * [jquery-minicolors](https://github.com/claviska/jquery-minicolors) - A tiny color picker plugin.
